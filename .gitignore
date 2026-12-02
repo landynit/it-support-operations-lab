@@ -1,0 +1,23 @@
+# Never commit secrets or credentials
+*.env
+.env
+*password*
+*secret*
+*credentials*
+
+# User lists that contain real or generated passwords
+*.csv
+!examples/*.csv
+
+# Large lab artifacts
+*.iso
+*.vdi
+*.vmdk
+*.ova
+*.vhd
+*.vhdx
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.swp
